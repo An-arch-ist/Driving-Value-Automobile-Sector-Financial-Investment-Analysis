@@ -1,2 +1,2 @@
 # Driving-Value-Automobile-Sector-Financial-Investment-Analysis
-dsefs
+Built an interactive Power BI dashboard to compare 5 automobile companies across key financial and investment indicators. The analysis examines Revenue, Market Cap, Net Profit, ROE, Dividend Yield and Debt-to-Equity, with sector-wise comparisons of revenue and profitability. The dashboard enables users to quickly identify stronger companies based on profitability, scale, shareholder returns and financial leverage, turning complex financial data into clear investment insights.
